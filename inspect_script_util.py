@@ -1,0 +1,16 @@
+with open('ai-workshop-v2.html','r',encoding='utf-8') as f:
+    c = f.read()
+
+idx = c.find('.hide')
+print('First .hide at char', idx)
+print('Context:', repr(c[max(0,idx-30):idx+60]))
+print()
+idx2 = c.find('modalVerify')
+print('modalVerify at char', idx2)
+print('Context:', c[max(0,idx2-10):idx2+300])
+print()
+idx3 = c.find('initModals')
+print('initModals at char', idx3)
+print()
+idx4 = c.find('closeVerifyModal')
+print('closeVerifyModal at char', idx4)
